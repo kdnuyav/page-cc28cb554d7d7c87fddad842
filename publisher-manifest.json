@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b7cfa9cc1afb6fdca82be5cc",
+  "owner": "kdnuyav",
+  "repo": "page-cc28cb554d7d7c87fddad842",
+  "title": "XMRth",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "cc28cb554d7d7c87fddad842",
+      "a": "XMRth",
+      "b": "机场官网线路发布页",
+      "entity": "XMRth",
+      "brand": "XMRth",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "90962851142dd099ea141ddcff79f53db683e45bc6cc4abc4a8136e989d158b6",
+      "content": {
+        "primary_entity": "XMRth",
+        "keyword1": "XMRth",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "XMRth 可在常见代理客户端中导入订阅使用，不同系统按对应客户端文档配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "按设备数量与月流量选择 XMRth 套餐，再配合对应客户端导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连上更快",
+          "AI_DESCRIPTION": "，XMRth 提供基础版、旗舰版与团队版三档套餐，月付价格从 ¥15 到 ¥85，年付为 ¥150、¥350 与 ¥850。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备，含 IPLC 专线游戏加速优化；团队版每月 1000GB、支持 20 台设备，并提供企业定制路由与专属客户经理服务。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，可 3 台设备同时在线；旗舰版每月 300GB，5 台设备；团队版每月 1000GB，20 台设备。按日常使用人数与流量消耗挑选即可。",
+          "AI_FAQ_ANSWER_2": "年付比月付更划算。基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850。若确定长期使用，直接选年付能省下数月费用。",
+          "AI_FAQ_ANSWER_3": "旗舰版提供 IPLC 专线游戏加速优化和全节点原生流媒体解锁，适合对延迟敏感的游戏与高清流媒体场景。",
+          "AI_FAQ_ANSWER_4": "可以。在客户端中新建配置并导入订阅链接，保存后选择节点连接。不同客户端的导入位置略有差异，参考对应客户端文档操作即可。",
+          "AI_FAQ_ANSWER_5": "团队版支持 20 台设备同时在线，并提供企业定制路由与专属客户经理服务，适合小团队或多设备办公环境。",
+          "AI_FAQ_INTRO": "订阅导入、设备数量与付费周期。",
+          "AI_FAQ_QUESTION_1": "XMRth 不同套餐的流量和设备数有什么区别？",
+          "AI_FAQ_QUESTION_2": "年付套餐比月付便宜多少？",
+          "AI_FAQ_QUESTION_3": "哪个套餐适合游戏加速与流媒体解锁？",
+          "AI_FAQ_QUESTION_4": "可以在多个客户端中导入订阅吗？",
+          "AI_FAQ_QUESTION_5": "团队版支持多少人同时使用？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "围绕流量、设备数与订阅周期，三档套餐覆盖个人到团队的使用场景。",
+          "AI_FEATURES_TITLE": "套餐核心特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "基础版解锁基础流媒体；旗舰版全节点原生流媒体解锁，并含 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "年付价格分别为 ¥150、¥350 与 ¥850，长期使用选年付更合适。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "线路与解锁",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先从套餐对比确定版本，再按设备选择客户端，最后参照客户端文档导入订阅完成配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "XMRth 面向海外加速场景，提供基础版、旗舰版与团队版三档套餐，覆盖每月 100GB 到 1000GB 流量，支持 3 台到 20 台设备同时在线，按需选择即可。",
+          "AI_HERO_SUBTITLE": "三档套餐，按设备与流量选",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 与 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，IPLC 游戏加速",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，1000GB 与 20 设备",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版适合流媒体与游戏加速，团队版面向多设备与团队场景。年付更省，可按人数和流量选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "对照基础版、旗舰版与团队版的流量、设备数和价格，确定适合自己使用习惯的套餐。",
+          "AI_STEP_TEXT_2": "根据常用设备系统，在客户端列表中选择对应客户端，并查看订阅导入所需的信息。",
+          "AI_STEP_TEXT_3": "依照所选客户端的文档，新建配置并导入订阅链接，保存后选择节点完成连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "XMRth 海外加速套餐"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fimkhgv.cn",
+    "host": "fimkhgv.cn"
+  },
+  "file_hashes": {
+    "index.html": "e50ec3c13031f0976202c019d22b6814ad247f4af3f60d8bf145765741c341e1",
+    "sitemap.xml": "b93c42f24c3c9a3753a69d4ac6b97777cc0aba48bb58a68792e49dd103021531",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3790fe9ae07c978ceb22fe702021b948cfea927557f7b25e6ed5bbe14fef5cc4",
+    "robots.txt": "85154910667a08a20ea7a118c1fd386bcfba5924ecafdfab8f8ef053f0d76957",
+    "485fa9e449b311a766d72567310ebe46.txt": "392a2cd9d271b316eee544ab7678383c8239910b0a7e0b1bf41cc66d46a2f46e"
+  },
+  "revision": "b2f3644854cb378ff2ce2489b98b99d2ccaf905e624b139bfdaafc9e4e3399c3"
+}
